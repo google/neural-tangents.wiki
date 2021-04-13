@@ -73,7 +73,7 @@ Synopsis:
 [A Mean Field Theory of Batch Normalization](https://arxiv.org/abs/1902.08129), ICLR 2019.    
 Synopsis:
 
-[Dynamical Isometry and a Mean Field Theory of LSTMs and GRUs](https://arxiv.org/abs/1901.08987), NeurIPS 2019 submission.
+[Dynamical Isometry and a Mean Field Theory of LSTMs and GRUs](https://arxiv.org/abs/1901.08987), preprint.     
 Synopsis:
 
 # Applications
@@ -95,16 +95,16 @@ Synopsis:
 [Nonlinear random matrix theory for deep learning](http://papers.nips.cc/paper/6857-nonlinear-random-matrix-theory-for-deep-learning), NeurIPS 2017.   
 Synopsis:
 
-[A Random Matrix Perspective on Mixtures of Nonlinearities in High Dimensions](https://arxiv.org/abs/1912.00827), ICML 2020 Submission.
+[A Random Matrix Perspective on Mixtures of Nonlinearities in High Dimensions](https://arxiv.org/abs/1912.00827), preprint.      
 Synopsis:
 
 [Geometry of neural network loss surfaces via random matrix theory](http://proceedings.mlr.press/v70/pennington17a.html), ICML 2017.   
 Synopsis:
 
-[Resurrecting the Sigmoid in Deep Learning Through Dynamical Isometry: Theory and Practice](http://papers.nips.cc/paper/7064-resurrecting-the-sigmoid-in-deep-learning-through-dynamical-isometry-theory-and-practice), NeurIPS 2017.
+[Resurrecting the Sigmoid in Deep Learning Through Dynamical Isometry: Theory and Practice](http://papers.nips.cc/paper/7064-resurrecting-the-sigmoid-in-deep-learning-through-dynamical-isometry-theory-and-practice), NeurIPS 2017.      
 Synopsis:  
 
-# Other topics:
+# Other papers:
 
 [Exponential expressivity in deep neural networks through transient chaos](http://papers.nips.cc/paper/6322-exponential-expressivity-in-deep-neural-networks-through-transient-chaos), NeurIPS 2016.   
 Synopsis:
