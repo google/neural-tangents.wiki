@@ -32,3 +32,26 @@ Synopsis:
 
 [Explaining Neural Scaling Laws](https://arxiv.org/abs/2102.06701), ICML 2021 Submission.      
 Synopsis: 
+
+
+# Correspondences with Gaussian Processes
+
+[Deep Neural Networks as Gaussian Processes](https://arxiv.org/abs/1711.00165), ICLR 2018.     
+Synopsis: Infinitely-wide deep neural networks (fully-connected) are in exact correspondence with GPs, before and after Bayesian inference.
+
+[Bayesian Deep Convolutional Networks with Many Channels are Gaussian Processes](https://arxiv.org/abs/1810.05148), ICLR 2019.     
+Synopsis: same result for CNNs.
+
+Infinite attention: NNGP and NTK for deep attention networks, ICML 2020.    
+Synopsis: same result for attention. 
+
+On the infinite width limit of neural networks with a standard parameterization, preprint 2020.    
+Synopsis:
+
+Exact posterior distributions of wide Bayesian neural networks, ICML 2020 UDL Workshop; BayLearn 2020.    
+Synopsis: Infinitely-wide deep neural networks are in exact correspondence with GPs, after Bayesian inference.
+
+# Software
+
+[Neural Tangents: Fast and Easy Infinite Neural Networks in Python](https://openreview.net/pdf?id=SklD9yrFPS) ([github](https://github.com/google/neural-tangents), [go/neural-tangents](http://go/neural-tangents)), ICLR 2020 spotlight.       
+Synopsis:
