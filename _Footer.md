@@ -7,10 +7,10 @@ Synopsis: Infinitely-wide deep networks behave exactly as linear models under SG
 Synopsis:
 
 [The Surprising Simplicity of the Early-Time Learning Dynamics of Neural Networks](https://proceedings.neurips.cc//paper_files/paper/2020/hash/c6dfc6b7c601ac2978357b7a81e2d7ae-Abstract.html), NeurIPS 2020.   
-Synopsis: Large width network learns a linear model on data in the early stage of training. 
+Synopsis: Large width network learns a linear model of data in the early stage of training. 
 
 [The large learning rate phase of deep learning: the catapult mechanism](https://arxiv.org/abs/2003.02218), in submission.      
-Synopsis: 
+Synopsis: Gradient descent dynamics under small vs large learning rate is separated by a phase transition as networks get wider.
 
 [Disentangling trainability and generalization in deep neural networks](https://arxiv.org/abs/1912.13053), ICML 2020.     
 Synopsis:
@@ -37,21 +37,87 @@ Synopsis:
 # Correspondences with Gaussian Processes
 
 [Deep Neural Networks as Gaussian Processes](https://arxiv.org/abs/1711.00165), ICLR 2018.     
-Synopsis: Infinitely-wide deep neural networks (fully-connected) are in exact correspondence with GPs, before and after Bayesian inference.
+Synopsis: Infinitely-wide deep neural networks (fully-connected) are in exact correspondence with GPs.
 
 [Bayesian Deep Convolutional Networks with Many Channels are Gaussian Processes](https://arxiv.org/abs/1810.05148), ICLR 2019.     
 Synopsis: same result for CNNs.
 
-Infinite attention: NNGP and NTK for deep attention networks, ICML 2020.    
+[Infinite attention: NNGP and NTK for deep attention networks](http://proceedings.mlr.press/v119/hron20a.html), ICML 2020.    
 Synopsis: same result for attention. 
 
-On the infinite width limit of neural networks with a standard parameterization, preprint 2020.    
+[On the infinite width limit of neural networks with a standard parameterization](https://arxiv.org/abs/2001.07301), preprint 2020.   
 Synopsis:
 
-Exact posterior distributions of wide Bayesian neural networks, ICML 2020 UDL Workshop; BayLearn 2020.    
+[Exact posterior distributions of wide Bayesian neural networks](https://arxiv.org/abs/2006.10541), ICML 2020 UDL Workshop; BayLearn 2020.    
 Synopsis: Infinitely-wide deep neural networks are in exact correspondence with GPs, after Bayesian inference.
 
 # Software
 
 [Neural Tangents: Fast and Easy Infinite Neural Networks in Python](https://openreview.net/pdf?id=SklD9yrFPS) ([github](https://github.com/google/neural-tangents), [go/neural-tangents](http://go/neural-tangents)), ICLR 2020 spotlight.       
 Synopsis:
+
+# Mean Field Theory of Signal Propagation
+
+[Deep Information Propagation](https://arxiv.org/abs/1611.01232), ICLR 2017.    
+Synopsis:
+
+[Mean Field Residual Networks: On the Edge of Chaos](http://papers.nips.cc/paper/6879-mean-field-residual-networks-on-the-edge-of-chaos), NeurIPS 2017.    
+Synopsis:
+
+[Dynamical Isometry and a Mean Field Theory of CNNs](https://arxiv.org/abs/1806.05393), ICML 2018.    
+Synopsis:
+
+[Dynamical Isometry and a Mean Field Theory of RNNs: Gating Enables Signal Propagation in Recurrent Neural Networks](https://arxiv.org/abs/1806.05394), ICML 2018.    
+Synopsis:
+
+[A Mean Field Theory of Batch Normalization](https://arxiv.org/abs/1902.08129), ICLR 2019.    
+Synopsis:
+
+[Dynamical Isometry and a Mean Field Theory of LSTMs and GRUs](https://arxiv.org/abs/1901.08987), NeurIPS 2019 submission.
+Synopsis:
+
+# Applications
+
+[Exploring the Uncertainty Properties of Neural Networks’ Implicit Priors in the Infinite-Width Limit](https://arxiv.org/abs/2010.07355),  ICLR 2021.    
+Synopsis:
+
+[Towards NNGP-guided Neural Architecture Search](https://arxiv.org/abs/2011.06006), preprint.    
+Synopsis:
+
+[Dataset Meta-Learning from Kernel-Ridge Regression](https://openreview.net/forum?id=l-PrrQrK0QR), ICLR 2021.   
+Synopsis:     
+
+# Random Matrix Theory and Deep Neural Networks
+
+[The Emergence of Spectral Universality in Deep Networks](https://arxiv.org/abs/1802.09979), AISTATS 2018.   
+Synopsis:
+
+[Nonlinear random matrix theory for deep learning](http://papers.nips.cc/paper/6857-nonlinear-random-matrix-theory-for-deep-learning), NeurIPS 2017.   
+Synopsis:
+
+[A Random Matrix Perspective on Mixtures of Nonlinearities in High Dimensions](https://arxiv.org/abs/1912.00827), ICML 2020 Submission.
+Synopsis:
+
+[Geometry of neural network loss surfaces via random matrix theory](http://proceedings.mlr.press/v70/pennington17a.html), ICML 2017.   
+Synopsis:
+
+[Resurrecting the Sigmoid in Deep Learning Through Dynamical Isometry: Theory and Practice](http://papers.nips.cc/paper/7064-resurrecting-the-sigmoid-in-deep-learning-through-dynamical-isometry-theory-and-practice), NeurIPS 2017.
+Synopsis:  
+
+# Other topics:
+
+[Exponential expressivity in deep neural networks through transient chaos](http://papers.nips.cc/paper/6322-exponential-expressivity-in-deep-neural-networks-through-transient-chaos), NeurIPS 2016.   
+Synopsis:
+
+[On the expressive power of deep neural networks](https://dl.acm.org/citation.cfm?id=3305975), ICML 2017.   
+Synopsis:   
+
+[Statistical mechanics of deep learning](https://www.annualreviews.org/doi/full/10.1146/annurev-conmatphys-031119-050745), Annual Review of Condensed Matter Physics 2020.     
+Synopsis: A review paper covering error landscapes, mean field theory of signal propagation, infinite-width networks, and probabilistic models.
+
+[A Correspondence Between Random Neural Networks and Statistical Field Theory](https://arxiv.org/abs/1710.06570), preprint.      
+Synopsis:
+
+
+
+
