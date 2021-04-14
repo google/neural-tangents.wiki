@@ -44,7 +44,7 @@ Synopsis: Infinitely-wide deep neural networks are in exact correspondence with 
 
 # Software
 
-[Neural Tangents: Fast and Easy Infinite Neural Networks in Python](https://openreview.net/pdf?id=SklD9yrFPS) ([github](https://github.com/google/neural-tangents), [go/neural-tangents](http://go/neural-tangents)), ICLR 2020 spotlight.       
+[Neural Tangents: Fast and Easy Infinite Neural Networks in Python](https://openreview.net/pdf?id=SklD9yrFPS) ([github](https://github.com/google/neural-tangents)), ICLR 2020 spotlight.       
 
 # Mean Field Theory of Signal Propagation
 
