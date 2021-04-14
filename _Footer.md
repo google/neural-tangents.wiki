@@ -1,4 +1,4 @@
-Here we highlight work done on the large width limit of neural networks by the creators of the [Neural Tangents](https://github.com/google/neural-tangents) repository, and other close collaborators within Google.
+Here we highlight work done on the large width limit of neural networks by the creators of the [Neural Tangents](https://github.com/google/neural-tangents) library, and other close collaborators within Google Brain.
 
 ## Dynamics and Generalization
 
