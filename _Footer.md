@@ -82,7 +82,7 @@ Synopsis: Infinitely-wide deep neural networks are in exact correspondence with 
 
 [Resurrecting the Sigmoid in Deep Learning Through Dynamical Isometry: Theory and Practice](http://papers.nips.cc/paper/7064-resurrecting-the-sigmoid-in-deep-learning-through-dynamical-isometry-theory-and-practice), NeurIPS 2017.      
 
-## Other papers:
+## Other papers
 
 [Exponential expressivity in deep neural networks through transient chaos](http://papers.nips.cc/paper/6322-exponential-expressivity-in-deep-neural-networks-through-transient-chaos), NeurIPS 2016.   
 
