@@ -93,6 +93,6 @@ Synopsis: A review paper covering error landscapes, mean field theory of signal 
 
 [A Correspondence Between Random Neural Networks and Statistical Field Theory](https://arxiv.org/abs/1710.06570), preprint.      
 
-
+[Information in Infinite Ensembles of Infinitely-Wide Neural Networks](http://proceedings.mlr.press/v118/shwartz-ziv20a.html), Proceedings of The 2nd Symposium on Advances in Approximate Bayesian Inference, 2020
 
 
