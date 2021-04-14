@@ -19,7 +19,7 @@ Synopsis: Gradient descent dynamics under small vs large learning rate is separa
 
 [Understanding Double Descent Requires a Fine-Grained Bias-Variance Decomposition](https://proceedings.neurips.cc/paper/2020/file/7d420e2b2939762031eed0447a9be19f-Paper.pdf), NeurIPS 2020.       
 
-[Temperature check: theory and practice for training models with softmax-cross-entropy losses](https://arxiv.org/abs/2010.07344), NeurIPS 2020 Submission.      
+[Temperature check: theory and practice for training models with softmax-cross-entropy losses](https://arxiv.org/abs/2010.07344), preprint.
 
 [The Effect of Network Width on Stochastic Gradient Descent and Generalization: an Empirical Study](https://arxiv.org/abs/1905.03776), ICML 2019.      
 
