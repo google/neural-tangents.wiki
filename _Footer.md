@@ -1,4 +1,6 @@
-# Dynamics and Generalization
+Here we highlight work done on the large width limit of neural networks by the creators of the [Neural Tangents](https://github.com/google/neural-tangents) repository, and other close collaborators within Google.
+
+## Dynamics and Generalization
 
 [Wide Neural Networks of Any Depth Evolve as Linear Models Under Gradient Descent](https://proceedings.neurips.cc/paper/2019/hash/0d1a9651497a38d8b1c3871c84528bd4-Abstract.html), NeurIPS 2019.  
 Synopsis: Infinitely-wide deep networks behave exactly as linear models under SGD.
@@ -26,7 +28,7 @@ Synopsis: Gradient descent dynamics under small vs large learning rate is separa
 [Explaining Neural Scaling Laws](https://arxiv.org/abs/2102.06701), ICML 2021 Submission.      
 
 
-# Correspondences with Gaussian Processes
+## Correspondences with Gaussian Processes
 
 [Deep Neural Networks as Gaussian Processes](https://arxiv.org/abs/1711.00165), ICLR 2018.     
 Synopsis: Infinitely-wide deep neural networks (fully-connected) are in exact correspondence with GPs. Predictions can be obtained via Bayesian inference.
@@ -42,11 +44,11 @@ Synopsis: same result for attention.
 [Exact posterior distributions of wide Bayesian neural networks](https://arxiv.org/abs/2006.10541), ICML 2020 UDL Workshop; BayLearn 2020.    
 Synopsis: Infinitely-wide deep neural networks are in exact correspondence with GPs, after Bayesian inference.
 
-# Software
+## Software
 
 [Neural Tangents: Fast and Easy Infinite Neural Networks in Python](https://openreview.net/pdf?id=SklD9yrFPS) ([github](https://github.com/google/neural-tangents)), ICLR 2020 spotlight.       
 
-# Mean Field Theory of Signal Propagation
+## Mean Field Theory of Signal Propagation
 
 [Deep Information Propagation](https://arxiv.org/abs/1611.01232), ICLR 2017.    
 
@@ -60,7 +62,7 @@ Synopsis: Infinitely-wide deep neural networks are in exact correspondence with 
 
 [Dynamical Isometry and a Mean Field Theory of LSTMs and GRUs](https://arxiv.org/abs/1901.08987), preprint.     
 
-# Applications
+## Applications
 
 [Exploring the Uncertainty Properties of Neural Networks’ Implicit Priors in the Infinite-Width Limit](https://arxiv.org/abs/2010.07355),  ICLR 2021.   
 
@@ -68,7 +70,7 @@ Synopsis: Infinitely-wide deep neural networks are in exact correspondence with 
 
 [Dataset Meta-Learning from Kernel-Ridge Regression](https://openreview.net/forum?id=l-PrrQrK0QR), ICLR 2021.       
 
-# Random Matrix Theory and Deep Neural Networks
+## Random Matrix Theory and Deep Neural Networks
 
 [The Emergence of Spectral Universality in Deep Networks](https://arxiv.org/abs/1802.09979), AISTATS 2018.   
 
@@ -80,7 +82,7 @@ Synopsis: Infinitely-wide deep neural networks are in exact correspondence with 
 
 [Resurrecting the Sigmoid in Deep Learning Through Dynamical Isometry: Theory and Practice](http://papers.nips.cc/paper/7064-resurrecting-the-sigmoid-in-deep-learning-through-dynamical-isometry-theory-and-practice), NeurIPS 2017.      
 
-# Other papers:
+## Other papers:
 
 [Exponential expressivity in deep neural networks through transient chaos](http://papers.nips.cc/paper/6322-exponential-expressivity-in-deep-neural-networks-through-transient-chaos), NeurIPS 2016.   
 
