@@ -1,5 +1,3 @@
-Here we highlight work done on the large width limit of neural networks by the creators of the [Neural Tangents](https://github.com/google/neural-tangents) library, and other close collaborators within Google.
-
 ## Dynamics and Generalization
 
 [Wide Neural Networks of Any Depth Evolve as Linear Models Under Gradient Descent](https://proceedings.neurips.cc/paper/2019/hash/0d1a9651497a38d8b1c3871c84528bd4-Abstract.html), NeurIPS 2019.  
