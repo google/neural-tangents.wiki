@@ -11,9 +11,9 @@ Synopsis: Large width network learns a linear model of data in the early stage o
 [The large learning rate phase of deep learning: the catapult mechanism](https://arxiv.org/abs/2003.02218), in submission.      
 Synopsis: Gradient descent dynamics under small vs large learning rate is separated by a phase transition as networks get wider.
 
-[Disentangling trainability and generalization in deep neural networks](https://arxiv.org/abs/1912.13053), ICML 2020.     
+[Disentangling trainability and generalization in deep neural networks](http://proceedings.mlr.press/v119/xiao20b.html), ICML 2020.     
 
-[Sensitivity and generalization in neural networks: an empirical study](https://arxiv.org/abs/1802.08760), ICLR 2018.    
+[Sensitivity and generalization in neural networks: an empirical study](https://openreview.net/forum?id=HJC2SzZCW), ICLR 2018.    
 
 [The Neural Tangent Kernel in High Dimensions: Triple Descent and a Multi-Scale Theory of Generalization](http://proceedings.mlr.press/v119/adlam20a/adlam20a.pdf), ICML 2020.     
 
@@ -21,17 +21,17 @@ Synopsis: Gradient descent dynamics under small vs large learning rate is separa
 
 [Temperature check: theory and practice for training models with softmax-cross-entropy losses](https://arxiv.org/abs/2010.07344), preprint.
 
-[The Effect of Network Width on Stochastic Gradient Descent and Generalization: an Empirical Study](https://arxiv.org/abs/1905.03776), ICML 2019.      
+[The Effect of Network Width on Stochastic Gradient Descent and Generalization: an Empirical Study](http://proceedings.mlr.press/v97/park19b.html), ICML 2019.      
 
-[Explaining Neural Scaling Laws](https://arxiv.org/abs/2102.06701), ICML 2021 Submission.      
+[Explaining Neural Scaling Laws](https://arxiv.org/abs/2102.06701), under review.     
 
 
 ## Correspondences with Gaussian Processes
 
-[Deep Neural Networks as Gaussian Processes](https://arxiv.org/abs/1711.00165), ICLR 2018.     
+[Deep Neural Networks as Gaussian Processes](https://openreview.net/forum?id=B1EA-M-0Z), ICLR 2018.     
 Synopsis: Infinitely-wide deep neural networks (fully-connected) are in exact correspondence with GPs. Predictions can be obtained via Bayesian inference.
 
-[Bayesian Deep Convolutional Networks with Many Channels are Gaussian Processes](https://arxiv.org/abs/1810.05148), ICLR 2019.     
+[Bayesian Deep Convolutional Networks with Many Channels are Gaussian Processes](https://openreview.net/forum?id=B1g30j0qF7), ICLR 2019.     
 Synopsis: same result for CNNs.
 
 [Infinite attention: NNGP and NTK for deep attention networks](http://proceedings.mlr.press/v119/hron20a.html), ICML 2020.    
@@ -48,29 +48,29 @@ Synopsis: Infinitely-wide deep neural networks are in exact correspondence with 
 
 ## Mean Field Theory of Signal Propagation
 
-[Deep Information Propagation](https://arxiv.org/abs/1611.01232), ICLR 2017.    
+[Deep Information Propagation](https://openreview.net/forum?id=H1W1UN9gg), ICLR 2017.    
 
 [Mean Field Residual Networks: On the Edge of Chaos](http://papers.nips.cc/paper/6879-mean-field-residual-networks-on-the-edge-of-chaos), NeurIPS 2017.    
 
-[Dynamical Isometry and a Mean Field Theory of CNNs](https://arxiv.org/abs/1806.05393), ICML 2018.    
+[Dynamical Isometry and a Mean Field Theory of CNNs](http://proceedings.mlr.press/v80/xiao18a.html), ICML 2018.    
 
-[Dynamical Isometry and a Mean Field Theory of RNNs: Gating Enables Signal Propagation in Recurrent Neural Networks](https://arxiv.org/abs/1806.05394), ICML 2018.    
+[Dynamical Isometry and a Mean Field Theory of RNNs: Gating Enables Signal Propagation in Recurrent Neural Networks](http://proceedings.mlr.press/v80/chen18i.html), ICML 2018.    
 
-[A Mean Field Theory of Batch Normalization](https://arxiv.org/abs/1902.08129), ICLR 2019.    
+[A Mean Field Theory of Batch Normalization](https://openreview.net/forum?id=SyMDXnCcF7), ICLR 2019.    
 
-[Dynamical Isometry and a Mean Field Theory of LSTMs and GRUs](https://arxiv.org/abs/1901.08987), preprint.     
+[Dynamical Isometry and a Mean Field Theory of LSTMs and GRUs](https://arxiv.org/abs/1901.08987), preprint 2019.     
 
 ## Applications
 
-[Exploring the Uncertainty Properties of Neural Networks’ Implicit Priors in the Infinite-Width Limit](https://arxiv.org/abs/2010.07355),  ICLR 2021.   
+[Exploring the Uncertainty Properties of Neural Networks’ Implicit Priors in the Infinite-Width Limit](https://openreview.net/forum?id=MjvduJCsE4),  ICLR 2021.   
 
-[Towards NNGP-guided Neural Architecture Search](https://arxiv.org/abs/2011.06006), preprint.    
+[Towards NNGP-guided Neural Architecture Search](https://arxiv.org/abs/2011.06006), preprint 2020.    
 
 [Dataset Meta-Learning from Kernel-Ridge Regression](https://openreview.net/forum?id=l-PrrQrK0QR), ICLR 2021.       
 
 ## Random Matrix Theory and Deep Neural Networks
 
-[The Emergence of Spectral Universality in Deep Networks](https://arxiv.org/abs/1802.09979), AISTATS 2018.   
+[The Emergence of Spectral Universality in Deep Networks](http://proceedings.mlr.press/v84/pennington18a.html), AISTATS 2018.   
 
 [Nonlinear random matrix theory for deep learning](http://papers.nips.cc/paper/6857-nonlinear-random-matrix-theory-for-deep-learning), NeurIPS 2017.   
 
