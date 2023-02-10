@@ -44,7 +44,13 @@ Synopsis: Infinitely-wide deep neural networks are in exact correspondence with 
 
 ## Software
 
-[Neural Tangents: Fast and Easy Infinite Neural Networks in Python](https://openreview.net/pdf?id=SklD9yrFPS) ([github](https://github.com/google/neural-tangents)), ICLR 2020 spotlight.       
+[Neural Tangents: Fast and Easy Infinite Neural Networks in Python](https://arxiv.org/abs/1912.02803) ([github](https://github.com/google/neural-tangents)), ICLR 2020 spotlight.
+
+[Fast Finite Width Neural Tangent Kernel](https://arxiv.org/abs/2206.08720) ([github](https://github.com/google/neural-tangents)), ICML 2022.       
+
+[Wide Bayesian neural networks have a simple weight posterior: theory and accelerated sampling](https://arxiv.org/abs/2206.07673) ([github](https://github.com/google/wide_bnn_sampling)), ICML 2022.
+
+[Fast Neural Kernel Embeddings for General Activations](https://arxiv.org/abs/2209.04121) ([github](https://github.com/insuhan/ntk_activations)), NeurIPS 2022.
 
 ## Mean Field Theory of Signal Propagation
 
